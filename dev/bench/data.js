@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1792292800744,
+  "lastUpdate": 1798429452003,
   "repoUrl": "https://github.com/si618/leetcode",
   "entries": {
     "Benchmarks": [
@@ -55908,6 +55908,342 @@ window.BENCHMARK_DATA = {
             "value": 5957.930314636231,
             "unit": "ns",
             "range": "± 45.26525363222684"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "sshnug.si+github@gmail.com",
+            "name": "Simon McKenna",
+            "username": "si618"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "179d855b4a56fdfd7d4ffcc21c7feddf72b9b6a7",
+          "message": "Stop CodeRabbit editing pull request descriptions (#213)\n\n## What changed\n\nCodeRabbit no longer writes its summary into a pull request description.\nA new `.coderabbit.yaml` sets `reviews.high_level_summary` to `false`,\nand its reviews stay as they are. Checked against the schema CodeRabbit\npublishes.\n\n## Why\n\nA squash merge takes the pull request description as the commit body. By\ndefault CodeRabbit adds a \"Summary by CodeRabbit\" section to it, so text\nthe author did not write ends up in the history.",
+          "timestamp": "2026-12-28T13:47:50+10:30",
+          "tree_id": "721ad26df041a15773416b2e072c596a2ca23b9e",
+          "url": "https://github.com/si618/leetcode/commit/179d855b4a56fdfd7d4ffcc21c7feddf72b9b6a7"
+        },
+        "date": 1798429451771,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "AddTwoNumbers in C#",
+            "value": 391406.04919577204,
+            "unit": "ns",
+            "range": "± 21089.854552691097"
+          },
+          {
+            "name": "BinarySearch in C#",
+            "value": 23.492028617858885,
+            "unit": "ns",
+            "range": "± 0.05749633003302532"
+          },
+          {
+            "name": "CanAttendMeetings in C#",
+            "value": 97.0507375160853,
+            "unit": "ns",
+            "range": "± 1.1863308779023956"
+          },
+          {
+            "name": "ClimbStairs in C#",
+            "value": 260450.61596679688,
+            "unit": "ns",
+            "range": "± 303.84259483807966"
+          },
+          {
+            "name": "ContainsDuplicate in C#",
+            "value": 1615479.6749441964,
+            "unit": "ns",
+            "range": "± 16950.72607122148"
+          },
+          {
+            "name": "CountBits in C#",
+            "value": 6227.749666929245,
+            "unit": "ns",
+            "range": "± 190.01181120851913"
+          },
+          {
+            "name": "Decode in C#",
+            "value": 84709.37729714134,
+            "unit": "ns",
+            "range": "± 3130.923336997307"
+          },
+          {
+            "name": "DiameterOfBinaryTree in C#",
+            "value": 2118688.138802083,
+            "unit": "ns",
+            "range": "± 2423.238589737076"
+          },
+          {
+            "name": "Encode in C#",
+            "value": 1654174.054296875,
+            "unit": "ns",
+            "range": "± 16698.382386589183"
+          },
+          {
+            "name": "FizzBuzz in C#",
+            "value": 6729.491417948405,
+            "unit": "ns",
+            "range": "± 115.99768166783808"
+          },
+          {
+            "name": "GroupAnagrams in C#",
+            "value": 1381298.913119612,
+            "unit": "ns",
+            "range": "± 39947.47139454832"
+          },
+          {
+            "name": "HammingWeight in C#",
+            "value": 9.097579347399565,
+            "unit": "ns",
+            "range": "± 0.03252183948198737"
+          },
+          {
+            "name": "Insert in C#",
+            "value": 14292.094750976563,
+            "unit": "ns",
+            "range": "± 58.067385639669524"
+          },
+          {
+            "name": "InvertTree in C#",
+            "value": 4707080.344401042,
+            "unit": "ns",
+            "range": "± 8960.846221564077"
+          },
+          {
+            "name": "IsAnagram in C#",
+            "value": 0.01855804535249869,
+            "unit": "ns",
+            "range": "± 0.0013149106074131507"
+          },
+          {
+            "name": "IsBalanced in C#",
+            "value": 3177735.150390625,
+            "unit": "ns",
+            "range": "± 21924.94071318335"
+          },
+          {
+            "name": "IsHappy in C#",
+            "value": 214.4900991598765,
+            "unit": "ns",
+            "range": "± 0.9502147849216689"
+          },
+          {
+            "name": "IsPalindrome in C#",
+            "value": 112958.24754987445,
+            "unit": "ns",
+            "range": "± 327.63723654496147"
+          },
+          {
+            "name": "IsSameTree in C#",
+            "value": 3252049.0563964844,
+            "unit": "ns",
+            "range": "± 62422.64769555663"
+          },
+          {
+            "name": "IsSubtree in C#",
+            "value": 3144804.77292352,
+            "unit": "ns",
+            "range": "± 68529.02891246897"
+          },
+          {
+            "name": "IsValidSudoku in C#",
+            "value": 2345.3353085835774,
+            "unit": "ns",
+            "range": "± 19.193277943502775"
+          },
+          {
+            "name": "KWeakestRows in C#",
+            "value": 299642.35107421875,
+            "unit": "ns",
+            "range": "± 186.23623072667192"
+          },
+          {
+            "name": "KthLargest in C#",
+            "value": 0.6166133880615234,
+            "unit": "ns",
+            "range": "± 0.010151093023961066"
+          },
+          {
+            "name": "LRUCache in C#",
+            "value": 12.13258625268936,
+            "unit": "ns",
+            "range": "± 0.035899942358851605"
+          },
+          {
+            "name": "LastStoneWeight in C#",
+            "value": 72643462.54166667,
+            "unit": "ns",
+            "range": "± 919888.6273866361"
+          },
+          {
+            "name": "LengthOfLongestSubstring in C#",
+            "value": 21379686.104910713,
+            "unit": "ns",
+            "range": "± 18623.808725468847"
+          },
+          {
+            "name": "LowestCommonAncestor in C#",
+            "value": 0.7203601726463863,
+            "unit": "ns",
+            "range": "± 0.006084918663298007"
+          },
+          {
+            "name": "MaxDepth in C#",
+            "value": 39472202.06153846,
+            "unit": "ns",
+            "range": "± 240395.29190035033"
+          },
+          {
+            "name": "MaxProfit in C#",
+            "value": 6036957.265003551,
+            "unit": "ns",
+            "range": "± 330398.238801438"
+          },
+          {
+            "name": "MaxSubarray in C#",
+            "value": 1010615.7810997596,
+            "unit": "ns",
+            "range": "± 3163.064815722321"
+          },
+          {
+            "name": "MaximumWealth in C#",
+            "value": 715776.2916666666,
+            "unit": "ns",
+            "range": "± 1162.4995270325637"
+          },
+          {
+            "name": "MergeTwoLists in C#",
+            "value": 2707131.44077621,
+            "unit": "ns",
+            "range": "± 82226.19870430617"
+          },
+          {
+            "name": "MiddleNode in C#",
+            "value": 6804747.728467988,
+            "unit": "ns",
+            "range": "± 244861.9811293556"
+          },
+          {
+            "name": "MinCostClimbingStairs in C#",
+            "value": 4140467.281510417,
+            "unit": "ns",
+            "range": "± 55147.64583671051"
+          },
+          {
+            "name": "MissingNumber in C#",
+            "value": 680964.3885091146,
+            "unit": "ns",
+            "range": "± 4739.538017446513"
+          },
+          {
+            "name": "NumIslands in C#",
+            "value": 28393096.104166668,
+            "unit": "ns",
+            "range": "± 363712.40428241965"
+          },
+          {
+            "name": "NumberOfSteps in C#",
+            "value": 23.341863624254863,
+            "unit": "ns",
+            "range": "± 0.041435375439292106"
+          },
+          {
+            "name": "PlusOne in C#",
+            "value": 3562151.9349724264,
+            "unit": "ns",
+            "range": "± 58733.3470125518"
+          },
+          {
+            "name": "ProductExceptSelf in C#",
+            "value": 273980.3501627604,
+            "unit": "ns",
+            "range": "± 401.7834972882463"
+          },
+          {
+            "name": "RansomNote in C#",
+            "value": 3982581.826622596,
+            "unit": "ns",
+            "range": "± 12903.511711120273"
+          },
+          {
+            "name": "ReverseBits in C#",
+            "value": 26.951895054181417,
+            "unit": "ns",
+            "range": "± 0.2504264879983364"
+          },
+          {
+            "name": "ReverseList in C#",
+            "value": 2.6418927013874054,
+            "unit": "ns",
+            "range": "± 0.008000527570381492"
+          },
+          {
+            "name": "RomanToInt in C#",
+            "value": 141.18740526835123,
+            "unit": "ns",
+            "range": "± 0.5912291417720127"
+          },
+          {
+            "name": "SingleNumber in C#",
+            "value": 811938.1810546875,
+            "unit": "ns",
+            "range": "± 3000.3795662405037"
+          },
+          {
+            "name": "Subsets in C#",
+            "value": 229.4461518128713,
+            "unit": "ns",
+            "range": "± 0.8966339933860763"
+          },
+          {
+            "name": "TopKFrequent in C#",
+            "value": 1794881.1608072917,
+            "unit": "ns",
+            "range": "± 2814.0220933500304"
+          },
+          {
+            "name": "Trie in C#",
+            "value": 40588380.77435897,
+            "unit": "ns",
+            "range": "± 335681.86057785305"
+          },
+          {
+            "name": "TwoSum in C#",
+            "value": 16843573.301041666,
+            "unit": "ns",
+            "range": "± 21665.483103098857"
+          },
+          {
+            "name": "UniquePaths in C#",
+            "value": 2565389.1415264425,
+            "unit": "ns",
+            "range": "± 5383.029782209273"
+          },
+          {
+            "name": "ValidParentheses in C#",
+            "value": 158471.84064127604,
+            "unit": "ns",
+            "range": "± 939.8512919096268"
+          },
+          {
+            "name": "ContainsDuplicate in F#",
+            "value": 3064950.085677083,
+            "unit": "ns",
+            "range": "± 32362.048082966972"
+          },
+          {
+            "name": "FizzBuzz in F#",
+            "value": 4508.586660531851,
+            "unit": "ns",
+            "range": "± 123.43957911017554"
           }
         ]
       }
